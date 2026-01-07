@@ -1,0 +1,56 @@
+# Visual Studio / .NET
+.vs/
+.vscode/
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+publish/
+*.dll
+*.exe
+*.pdb
+*.app
+*.appref-ms
+*.msix
+*.nupkg
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Rider / JetBrains
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+
+# ASP.NET / local settings
+appsettings.*.json
+secrets.json
+secrets.*
+launchSettings.json
+
+# Rider / JetBrains
+.idea/
+
+# Coverage
+coverage.opencover.xml
+coverage/
+
+# dotnet tool caches
+.dotnet_tools/
+
+# Misc
+*.pid
+*.pid.lock
